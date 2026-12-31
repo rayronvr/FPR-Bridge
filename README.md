@@ -38,6 +38,10 @@ SHA-256: `0cb3aaaddc6f79fafcaf3b7cbc902d15c3c3e68be78321c735cdb9199ec68e9e`
 
 In a command prompt: `certutil -hashfile FPR-CTC-Bridge-Setup-1.0.1-win-x64.exe SHA256`
 
+## Coming next
+
+The next update brings **signal and block logic**. It will arrive as an update to all three FPR programs: [FPR CTC](https://github.com/rayronvr/FPR-CTC-desktop), the [FPR CTC APP](https://github.com/rayronvr/FPR-CTC-APP), and FPR Bridge.
+
 ## License
 
 Copyright © 2026 Rayron VR. All rights reserved. This repository hosts release downloads only.
