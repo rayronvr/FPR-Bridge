@@ -6,7 +6,7 @@ FPR CTC Bridge connects your HO layout's command station to **FPR CTC**, the des
 
 ## Download
 
-Get the latest installer from the [Releases page](../../releases/latest).
+Get the latest installer `FPR-CTC-Bridge-Setup-1.1.4.2-win-x64.exe` or the portable `FPR-CTC-Bridge-1.1.4.2-win-x64-portable.exe` from the [Releases page](../../releases/latest).
 
 ## What it does
 
@@ -21,11 +21,11 @@ Get the latest installer from the [Releases page](../../releases/latest).
 
 - Windows 10 or 11, 64-bit
 - A supported command station or interface
-- [FPR CTC 1.0.1 or later](https://github.com/rayronvr/FPR-CTC-desktop/releases/latest)
+- [FPR CTC 1.1.4.3 or later](https://github.com/rayronvr/FPR-CTC-desktop/releases/latest)
 
 ## Install
 
-1. Download `FPR-CTC-Bridge-Setup-1.0.1-win-x64.exe` from the release.
+1. Download `FPR-CTC-Bridge-Setup-1.1.4.2-win-x64.exe` from the release, or `FPR-CTC-Bridge-1.1.4.2-win-x64-portable.exe` to run without installing.
 2. Run the installer. It isn't code-signed yet, so if Windows SmartScreen warns about an unknown publisher, choose **More info**, then **Run anyway**.
 3. Choose to install for all users or just you, pick a folder, and finish. Start menu and desktop shortcuts are created.
 4. Open FPR CTC Bridge, select your command station, set its COM port or network address, and connect.
@@ -34,9 +34,9 @@ Uninstall from Windows **Installed apps**. Your settings are kept for a later re
 
 ## Verify your download
 
-SHA-256: `0cb3aaaddc6f79fafcaf3b7cbc902d15c3c3e68be78321c735cdb9199ec68e9e`
+SHA-256: `c33054b6165fbed8253816c972b09820e765ee8f1e8c4ce9fdc65838c90ece72`
 
-In a command prompt: `certutil -hashfile FPR-CTC-Bridge-Setup-1.0.1-win-x64.exe SHA256`
+In a command prompt: `certutil -hashfile FPR-CTC-Bridge-Setup-1.1.4.2-win-x64.exe SHA256`
 
 ## Known issues
 
